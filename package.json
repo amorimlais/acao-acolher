@@ -1,22 +1,28 @@
 {
   "name": "acao-acolher-site",
   "private": true,
-  "version": "0.0.1",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npx vite build",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/playpen-sans": "^5.3.1",
+    "lucide-react": "^1.94.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "vite": "^5.4.0"
+    "react-router": "^8.5.5"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.0"
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
   },
   "engines": {
-    "node": "20.x"
+    "node": "24.x"
   }
 }

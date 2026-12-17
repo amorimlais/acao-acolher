@@ -3,14 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- Logo da aba do navegador -->
+    <meta name="description" content="A Ação Acolher é um projeto social formado por voluntários que visitam casas de acolhimento para levar carinho, conversa e boas memórias às crianças." />
+    <meta name="theme-color" content="#fdf6ee" />
     <link rel="icon" type="image/png" href="/logo.png" />
-
     <title>Ação Acolher</title>
   </head>
 
   <body>
+    <!-- O Netlify lê este formulário oculto para receber as inscrições feitas no site. -->
+    <form name="voluntario" data-netlify="true" netlify-honeypot="site" hidden>
+      <input name="nome" />
+      <input name="email" type="email" />
+      <input name="whatsapp" />
+      <input name="contribuicao" />
+      <textarea name="motivo"></textarea>
+      <input name="privacidade" />
+      <input name="site" />
+    </form>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

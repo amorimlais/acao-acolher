@@ -8,22 +8,24 @@ O projeto tem como objetivo fortalecer a comunicação entre a instituição, vo
 
 ## Tecnologias Utilizadas
 
-- React
-- Vite
-- JavaScript
-- HTML5
-- CSS3
-- Git
-- GitHub
-- Netlify
+- React, Vite e JavaScript
+- React Router (páginas)
+- Tailwind CSS (estilos)
+- Lucide React (ícones)
+- Netlify e GitHub
 
-## Funcionalidades
+## Páginas
 
-- Apresentação institucional
-- Divulgação de campanhas e projetos
-- Informações para doações
-- Canal de contato
-- Interface responsiva
+Início, Sobre nós, Nossas ações, Agenda, Como ajudar, Galeria, Transparência, Contato, Seja voluntário e Privacidade.
+
+## Como atualizar o conteúdo
+
+- **Instagram, formulário, Pix e fotos:** `src/content/projeto.js`
+- **Datas das visitas:** `src/content/visitas.js`
+- **Inscrições de voluntários:** Netlify, menu Forms (é preciso ativar a detecção de formulários)
+- **Arquivos de imagem:** pasta `img/`
+
+Não publique fotos com rostos de crianças ou cuidadoras, nem o nome ou o endereço das casas de acolhimento.
 
 ## Execução Local
 
