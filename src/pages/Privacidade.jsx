@@ -2,7 +2,7 @@ import TopoPagina from '../components/TopoPagina.jsx'
 import { INSTAGRAM } from '../content/projeto.js'
 
 const TOPICOS = [
-  ['Quais dados pedimos', 'Nome completo, e-mail, WhatsApp, forma de contribuição e, se você quiser contar, o motivo para participar. Não informe dados de saúde, documentos ou informações sobre as crianças.'],
+  ['Quais dados pedimos', 'Nome completo, e-mail, WhatsApp, forma de contribuição e, se você quiser contar, o motivo para participar. O envio também registra dados técnicos, como o endereço IP e o navegador usado. Não informe dados de saúde, documentos ou informações sobre as crianças.'],
   ['Para que usamos', 'Para analisar sua inscrição, falar com você e organizar as atividades do projeto. Não vendemos seus dados nem os usamos para publicidade.'],
   ['Quem tem acesso', 'Somente a equipe da Ação Acolher. As inscrições ficam guardadas no Netlify, serviço que hospeda este site e que pode armazenar dados fora do Brasil.'],
   ['Por quanto tempo', 'Enquanto forem necessários para a sua participação ou até você pedir a exclusão.'],
